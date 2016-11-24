@@ -1,0 +1,3 @@
+`hakyll-convert` should automate the most common mechanical work involved in moving from user's previous blogging platform to Hakyll.  This boils down to converting backups into files that Hakyll understands. Things that aren't in the backup—Disqus comments, for example, or images hosted on Picasa—are out of `hakyll-convert`'s scope.
+
+Preserving the content is the priority. If backup contains HTML, we output HTML files; converting between formats is out of scope.
